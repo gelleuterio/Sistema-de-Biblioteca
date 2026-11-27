@@ -30,7 +30,7 @@ gcc biblioteca.c -o biblioteca
 ## Fluxograma
 O fluxograma abaixo representa o processo de empréstimo de livros.
 
-![Fluxograma de empréstimo](fluxograma-emprestimo.png)
+![Fluxograma de empréstimo](Fluxograma.png)
 
 ## Integrantes
 - Gabryela M.
