@@ -33,9 +33,11 @@ O fluxograma abaixo representa o processo de empréstimo de livros.
 ![Fluxograma de empréstimo](Fluxograma.png)
 
 ## Integrantes
-- Gabryela M.
-- Lorrana T.
-- Rafael J.
+- Lorrana Tavares
+- Gabryela Machado
+- Gabrielly Victória
+- Giovanna Victoria
+- Rafael José
 
 ## Projeto Integrador
 Trabalho desenvolvido para a unidade curricular de Linguagem C.
