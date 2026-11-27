@@ -16,14 +16,7 @@ O Sistema de Biblioteca foi desenvolvido em linguagem C com o objetivo de facili
 - Linguagem C
 - Git e GitHub
 
-## Como executar
-1. Baixe ou clone este repositório.
-2. Abra a pasta do projeto.
-3. Compile o arquivo pelo terminal:
 
-```bash
-gcc biblioteca.c -o biblioteca
-```
 
 
 
@@ -39,5 +32,4 @@ O fluxograma abaixo representa o processo de empréstimo de livros.
 - Giovanna Victoria
 - Rafael José
 
-## Projeto Integrador
-Trabalho desenvolvido para a unidade curricular de Linguagem C.
+
